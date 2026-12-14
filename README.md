@@ -177,3 +177,5 @@ If you have any questions or need help, please:
 **Made with ❤️ by [Fab Waseem](https://github.com/fabwaseem)**
 
 </div>
+
+Built by [Waseem Anjum](https://fabwaseem.com).
